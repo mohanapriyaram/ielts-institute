@@ -1,0 +1,16 @@
+.testimonials{ padding:48px 0; background:transparent; }
+.testimonials h2{ color:var(--primary); font-size:28px; margin-bottom:22px; }
+
+.testimonial-list{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:18px;
+}
+.testimonial-card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+}
+.quote{ font-style:italic; color:var(--muted); margin-bottom:12px; }
+.testimonial-card h4{ color:var(--primary); font-size:14px; margin:0; }
